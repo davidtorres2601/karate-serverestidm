@@ -1,5 +1,5 @@
 @HappyPath
-@ListarUsuarios
+@ListarUsuario
 Feature: Listar usuarios
 
   Background:

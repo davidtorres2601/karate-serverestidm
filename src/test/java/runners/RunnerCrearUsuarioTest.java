@@ -2,12 +2,12 @@ package runners;
 
 import com.intuit.karate.junit5.Karate;
 
-public class RunnerListarUsuario {
+public class RunnerCrearUsuarioTest {
 
     @Karate.Test
     Karate testAll() {
         return Karate.run("classpath:features/usuarios")
-                .tags("@ListarUsuario");
+                .tags("@CrearUsuario");
     }
 
 

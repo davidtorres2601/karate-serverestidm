@@ -1,13 +1,14 @@
+
 package runners;
 
 import com.intuit.karate.junit5.Karate;
 
-public class RunnerCrearUsuario {
+public class RunnerObtenerUsuarioTest {
 
     @Karate.Test
     Karate testAll() {
         return Karate.run("classpath:features/usuarios")
-                .tags("@CrearUsuario");
+                .tags("@ObtenerUsuario");
     }
 
 
